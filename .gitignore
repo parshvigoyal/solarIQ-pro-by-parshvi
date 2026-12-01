@@ -1,9 +1,11 @@
 __pycache__/
+.pytest_cache/
 .env
 *.pkl
 *.log
-*.DS_Store
+.DS_Store
 venv/
+.venv/
 
-# Ignore only the SAM model
-models/sam_vit_b_01ec64.pth
+# Model weights are downloaded automatically on first run
+models/
