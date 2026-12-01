@@ -2,7 +2,7 @@
 
 Click a roof in a satellite image and SolarIQ Pro measures its usable area, plans a real panel layout, simulates the energy output for that location and builds a 25-year financial case, all in a few seconds.
 
-**Live app:** _add your Streamlit link here_
+**Live app:** [solariq-pro.streamlit.app](https://solariq-pro.streamlit.app/)
 
 Built by **Parshvi Goyal** during the AI internship at **AICTE IDEA Lab, LNCT Bhopal**.
 
